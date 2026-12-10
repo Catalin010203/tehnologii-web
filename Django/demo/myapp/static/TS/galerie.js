@@ -1,3 +1,4 @@
+"use strict";
 const images = [
     "/static/MEDIA/carousel1.jpg",
     "/static/MEDIA/carousel2.jpg",
@@ -13,4 +14,3 @@ function nextImage() {
     mainImage.src = images[currentIndex];
 }
 setInterval(nextImage, 3000);
-export {};
